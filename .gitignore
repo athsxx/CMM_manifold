@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Databases
+*.db
+*.sqlite3
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Temporary image fix files
+*.__imgfix__
+
+# Ignore test output spreadsheets
+*output*.xlsx
+test_mapped_output_508.xlsx
+test_compiled_database.xlsx
+temp_openpyxl_saved.xlsx
+Output .xlsx
+Output.xlsx
