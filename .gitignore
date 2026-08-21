@@ -1,27 +1,35 @@
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Virtual environments
 .venv/
 venv/
 env/
+dist/
+build/
+*.spec
 
-# Databases
-*.db
-*.sqlite3
+# Node / Electron
+node_modules/
+electron-app/dist/
+electron-app/node_modules/
+
+# Executables and Archives
+*.exe
+*.zip
+*.tar.gz
+*.dmg
+CMM_Report_Automation_App/
+CMM_Report_Automation_FINAL/
 
 # OS metadata
 .DS_Store
 Thumbs.db
 
-# Temporary image fix files
-*.__imgfix__
-
-# Ignore test output spreadsheets
+# Temporary / Output spreadsheets
+*FILLED*.xlsx
 *output*.xlsx
-test_mapped_output_508.xlsx
-test_compiled_database.xlsx
-temp_openpyxl_saved.xlsx
-Output .xlsx
+test_*.xlsx
+temp_*.xlsx
 Output.xlsx
+Output .xlsx

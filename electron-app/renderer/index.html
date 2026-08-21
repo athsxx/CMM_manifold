@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMM Report Automation</title>
+  <link rel="stylesheet" href="styles/godrej.css">
+</head>
+<body>
+
+<div class="window">
+
+  <!-- Simulated Title Bar -->
+  <div class="titlebar">
+    <div class="titlebar-icon">4B</div>
+    <span class="titlebar-text">CMM Report Automation — Godrej Aerospace</span>
+  </div>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="page-logo">4B</div>
+    <div class="page-title">
+      <h1>CMM Report Automation</h1>
+      <p>Shop 4B &mdash; HAL LESA &nbsp;|&nbsp; Instrument Filter: ASCO07</p>
+    </div>
+  </div>
+
+  <!-- Main Scrollable Content -->
+  <div class="content">
+
+    <!-- GroupBox 1: DIP Output Template -->
+    <div class="group-box">
+      <div class="group-header">
+        <span class="group-label">DIP Output Template</span>
+      </div>
+      <div class="group-body">
+        <div class="field-row">
+          <input type="text" id="template-input" class="text-input"
+            placeholder="Select DIP inspection report template (.xlsx)..." readonly>
+          <button id="template-browse" class="btn">Browse...</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- GroupBox 2: CMM Setup Files -->
+    <div class="group-box">
+      <div class="group-header">
+        <span class="group-label">CMM Setup Files (PC-DMIS)</span>
+        <div class="group-actions">
+          <button id="cmm-add-btn" class="btn btn-sm">Add Files</button>
+          <button id="cmm-clear-btn" class="btn btn-sm">Clear</button>
+        </div>
+      </div>
+      <div class="group-body">
+        <!-- Drop Zone -->
+        <div id="drop-zone" class="dropzone">
+          <span class="dropzone-icon">📥</span>
+          <span>Drag files here, or click Add Files</span>
+        </div>
+
+        <!-- File List -->
+        <div id="file-list" class="file-list">
+          <div id="file-empty" class="file-list-empty">
+            No files added. Add Setup 1 and Setup 2 files for each GH serial.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GroupBox 3: Output Destination -->
+    <div class="group-box">
+      <div class="group-header">
+        <span class="group-label">Output File</span>
+      </div>
+      <div class="group-body">
+        <div class="field-row">
+          <input type="text" id="output-input" class="text-input"
+            placeholder="Destination path for the filled inspection report...">
+          <button id="output-browse" class="btn">Browse...</button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div id="progress-wrap" class="progress-wrap">
+          <div class="progress-label">
+            <span id="progress-label-text">Processing...</span>
+            <span id="progress-pct">0%</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div id="results-row" class="results-row"></div>
+
+        <!-- Log Box -->
+        <div id="log-box" class="log-box">
+          <div id="log-content"></div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /content -->
+
+  <!-- Bottom Action Bar -->
+  <div class="action-bar">
+    <div class="status-line">
+      <div class="status-dot" id="status-dot"></div>
+      <span id="status-text" class="status-text">Ready. Select a DIP template and add CMM setup files to begin.</span>
+    </div>
+    <div class="action-btns">
+      <button id="open-folder-btn" class="btn" style="display:none;">Open Output Folder</button>
+      <button id="generate-btn" class="btn btn-accent">Generate Report</button>
+    </div>
+  </div>
+
+</div><!-- /window -->
+
+<!-- Scripts -->
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="js/sr-matcher.js"></script>
+<script src="js/cmm-parser.js"></script>
+<script src="js/template-filler.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
