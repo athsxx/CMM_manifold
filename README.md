@@ -1,6 +1,6 @@
-# Godrej Aerospace — CMM Report Automation
+CMM Report Automation
 
-> **Shop 4B | HAL-LESA Manifold CMM Measurement Auto-Mapper & Tolerance Evaluator**
+ Manifold CMM Measurement Auto-Mapper & Tolerance Evaluator**
 
 Automates the compilation of multi-setup CMM measurement Excel files into FAIR inspection report templates for HAL-LESA manifolds, preserving 100% template layout, fonts, borders, headers, and formulas while evaluating drawing tolerances with intelligent metrology rules.
 
